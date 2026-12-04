@@ -8,7 +8,7 @@
 }
 .hero-wrapper {
   position: relative;
-  background-image: url("../assets/images/fundo-hero-js-mobile.webp");
+  background-image: url("../assets/images/fundo-hero-mobile.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -59,6 +59,12 @@
 }
 .hero-content > p {
   font-weight: 400;
+  max-width: 65%;
+
+  line-height: 1.55;
+  color: #c0c0c0;
+  text-wrap: pretty;
+
 }
 .hero-bottom {
   display: flex;
