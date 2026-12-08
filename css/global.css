@@ -44,3 +44,6 @@ body {
   min-height: 100dvh;
   font-family: "Montserrat", sans-serif;
 }
+html {
+  scroll-behavior: smooth;
+}
