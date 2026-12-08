@@ -19,11 +19,7 @@ const linksMenu = menuNavegacao.querySelectorAll("a");
 
 linksMenu.forEach((link) => {
   link.addEventListener("click", () => {
-    menuNavegacao.classList.remove("aberto");
-    menuOverlay.classList.remove("ativo");
-
-    botaoMenu.setAttribute("aria-expanded", "false");
-    botaoMenu.setAttribute("aria-label", "Abrir menu");
+    fecharMenu();
   });
 });
 
