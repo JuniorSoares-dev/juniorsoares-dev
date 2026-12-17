@@ -81,9 +81,9 @@
   justify-content: center;
   align-items: center;
 
-  min-height: 52px;
+  min-height: 46px;
 
-  padding: 15px 30px;
+  padding: 0 1.25rem;
   font-size: 0.875rem;
   font-weight: 600;
   line-height: 1;
@@ -120,8 +120,8 @@
 }
 .hero-bottom .btn.btn-primario {
   color: #050505;
-  background-color: #f5f5f4;
-  border: 1px solid #f5f5f4;
+  background-color: #e8e9eb;
+  border: 1px solid #e8e9eb;
 }
 
 .hero-bottom .btn:active {
@@ -132,7 +132,26 @@
   outline: 2px solid #ffffff;
   outline-offset: 3px;
 }
-
+.hero-bottom .btn.btn-primario:hover {
+  border: 2px solid transparent;
+  background: 
+    /* Miolo totalmente branco e limpo (sem ponteiro no meio) */
+    linear-gradient(#ffffff, #ffffff) padding-box,
+    /* Apenas a borda tem o feixe preto percorrendo o contorno */
+    conic-gradient(
+        from var(--angulo),
+        #e5e5e5 0deg,
+        #d4d4d4 280deg,
+        #555555 315deg,
+        #000000 335deg,
+        /* Feixe preto intenso percorrendo a borda */ #000000 348deg,
+        #555555 355deg,
+        #e5e5e5 360deg
+      )
+      border-box;
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.65); /* Aura branca ao redor no fundo preto */
+  animation: luz-borda 3s linear infinite;
+}
 .hero-bottom .btn.btn-secundario:hover {
   border-color: transparent;
 
@@ -153,25 +172,6 @@
 
   animation: luz-borda 3s linear infinite;
 }
-.hero-bottom .btn.btn-primario:hover {
-  border: 2px solid transparent;
-  background: 
-    /* Miolo totalmente branco e limpo (sem ponteiro no meio) */
-    linear-gradient(#ffffff, #ffffff) padding-box,
-    /* Apenas a borda tem o feixe preto percorrendo o contorno */
-    conic-gradient(
-      from var(--angulo),
-      #e5e5e5 0deg,
-      #d4d4d4 280deg,
-      #555555 315deg,
-      #000000 335deg,   /* Feixe preto intenso percorrendo a borda */
-      #000000 348deg,
-      #555555 355deg,
-      #e5e5e5 360deg
-    ) border-box;
-  box-shadow: 0 0 18px rgba(255, 255, 255, 0.65); /* Aura branca ao redor no fundo preto */
-  animation: luz-borda 3s linear infinite;
-}
 @keyframes luz-borda {
   to {
     --angulo: 360deg;
@@ -184,8 +184,12 @@
   .hero-content p {
     font-size: 0.8125rem;
   }
-  .hero-bottom a {
-    padding: 14px 20px;
+  .hero-bottom {
+    max-width: 20rem;
+  }
+  .hero-bottom .btn {
+    font-size: 0.775rem;
+    padding: 12px 18px;
   }
   .hero-foto {
     width: 18rem;
