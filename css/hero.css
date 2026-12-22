@@ -239,13 +239,12 @@
     animation: none;
   }
 }
-@media (max-width: 400px) {
+@media (max-width: 420px) {
   .hero-content h1 {
     font-size: 2.4rem;
   }
   .hero-content p {
     font-size: 0.9125rem;
-    max-width: 56%;
   }
   .hero-bottom .btn {
     font-size: 0.775rem;
