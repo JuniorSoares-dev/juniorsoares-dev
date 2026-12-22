@@ -4,7 +4,7 @@
   flex-direction: column;
   flex: 1;
   gap: 1.25rem;
-  padding: 2rem 1.5rem 2rem 1.5rem;
+  padding: 4rem 1.5rem 2rem;
 }
 .hero-wrapper {
   position: relative;
@@ -16,7 +16,7 @@
 }
 .hero-foto {
   position: absolute;
-  width: 20rem;
+  width: 21rem;
   z-index: 1;
   bottom: 0;
   right: 0;
@@ -60,7 +60,7 @@
 }
 .hero-content > p {
   font-weight: 400;
-  max-width: 65%;
+  max-width: 59%;
 
   line-height: 1.55;
   color: #c0c0c0;
@@ -239,19 +239,33 @@
     animation: none;
   }
 }
-@media (max-width: 400px) {
+@media (max-width: 425px) {
   .hero-content h1 {
     font-size: 2.2rem;
   }
   .hero-content p {
-    font-size: 0.8125rem;
-  }
-  .hero-bottom {
-    max-width: 20rem;
+    font-size: 0.9125rem;
+    max-width: 56%;
   }
   .hero-bottom .btn {
     font-size: 0.775rem;
     padding: 12px 18px;
+  }
+  .hero-foto {
+    width: 20rem;
+  }
+}
+@media (max-width: 380px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  .hero-content p {
+    font-size: 0.8125rem;
+    max-width: 56%;
+  }
+  .hero-bottom .btn {
+    font-size: 0.775rem;
+    padding: 10px 16px;
   }
   .hero-foto {
     width: 18rem;
