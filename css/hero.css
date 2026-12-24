@@ -276,13 +276,16 @@
   .hero-label p {
     letter-spacing: 0.2em;
   }
-
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
   .hero-content > p {
     font-size: 0.9125rem;
     max-width: 59%;
   }
 
   .hero-bottom .btn {
+    font-size: 0.875rem;
     padding-inline: 1.125rem;
   }
 
@@ -303,10 +306,6 @@
 
   .hero-foto {
     width: 21rem;
-  }
-
-  .hero-content h1 {
-    font-size: 2.5rem;
   }
 
   .hero-content > p {
