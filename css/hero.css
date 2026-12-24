@@ -4,26 +4,31 @@
   flex-direction: column;
   flex: 1;
   gap: 1.25rem;
-  padding: 4rem 1.5rem 2rem;
+  padding: 2.5rem 1.25rem 2rem;
 }
 .hero-wrapper {
   position: relative;
-  padding-top: 77px;
+  /* Altura aproximada do header fixo; o respiro visual fica no .hero. */
+  padding-top: 4rem;
   background-image: url("../assets/images/fundo-hero-mobile.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  overflow: hidden;
 }
 .hero-foto {
   position: absolute;
-  width: 21rem;
+  /* A foto acompanha a largura da tela, sem passar de 20rem no mobile. */
+  width: min(82vw, 20rem);
   z-index: 1;
   bottom: 0;
   right: 0;
+  right: -20px;
 }
 .hero-label,
 .hero-content,
-.hero-bottom {
+.hero-bottom,
+.hero-disponibilidade {
   position: relative;
   z-index: 2;
 }
@@ -46,12 +51,12 @@
 .hero-label p {
   font-size: 0.6rem;
   font-weight: 400;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.16em;
   color: #c0c0c0;
 }
 .hero-content h1 {
   font-weight: 300;
-  font-size: 2.5rem;
+  font-size: 2.25rem;
   line-height: 1.1;
 }
 .hero-content h1 span {
@@ -60,7 +65,8 @@
 }
 .hero-content > p {
   font-weight: 400;
-  max-width: 59%;
+  font-size: 0.8125rem;
+  max-width: 62%;
 
   line-height: 1.55;
   color: #c0c0c0;
@@ -75,7 +81,8 @@
 }
 
 .hero-bottom .btn {
-  flex: 1;
+  flex: 1 1 0;
+  min-width: 0;
 
   display: inline-flex;
   justify-content: center;
@@ -83,8 +90,8 @@
 
   min-height: 46px;
 
-  padding: 0 1.25rem;
-  font-size: 0.875rem;
+  padding: 0 0.625rem;
+  font-size: 0.72rem;
   font-weight: 600;
   line-height: 1;
   text-decoration: none;
@@ -98,10 +105,11 @@
   border: 1px solid #c0c0c0;
   border-radius: 999px;
 
-  transition: 0.3s ease;
-  border-color: 0.3s ease;
-  color: 0.3s ease;
-  transform: 0.3 ease;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
 
   --angulo: 0deg;
 }
@@ -178,10 +186,6 @@
   }
 }
 .hero-disponibilidade {
-  position: relative;
-  z-index: 2;
-  align-items: flex-start;
-
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -201,7 +205,7 @@
   -webkit-backdrop-filter: blur(8px);
 
   color: #f5f5f5;
-  font-size: 0.8125rem;
+  font-size: 0.78rem;
   font-weight: 600;
   line-height: 1;
 }
@@ -216,7 +220,7 @@
 .hero-stack {
   padding-left: 0.75rem;
   color: #c0c0c0;
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 400;
   letter-spacing: 0.08em;
   line-height: 1;
@@ -239,34 +243,78 @@
     animation: none;
   }
 }
-@media (max-width: 420px) {
+/* Celulares a partir de 360px */
+@media (min-width: 360px) {
+  .hero {
+    padding-top: 3.5rem;
+    padding-inline: 1.5rem;
+  }
+
   .hero-content h1 {
     font-size: 2.4rem;
   }
-  .hero-content p {
-    font-size: 0.9125rem;
+
+  .hero-content > p {
+    font-size: 0.875rem;
+    max-width: 60%;
   }
+
   .hero-bottom .btn {
     font-size: 0.775rem;
-    padding: 12px 18px;
-  }
-  .hero-foto {
-    width: 20rem;
+    padding-inline: 0.875rem;
   }
 }
-@media (max-width: 380px) {
-    .hero-content h1 {
-    font-size: 2.4rem;
-  }
-  .hero-content p {
-    font-size: 0.8125rem;
-    max-width: 56%;
-  }
-  .hero-bottom .btn {
-    font-size: 0.775rem;
-    padding: 10px 16px;
+
+/* Celulares a partir de 390px: mantém o visual atual do iPhone 11. */
+@media (min-width: 390px) {
+  .hero {
+    padding-top: 4rem;
   }
   .hero-foto {
-    width: 19rem;
+    right: -10px;
+  }
+  .hero-label p {
+    letter-spacing: 0.2em;
+  }
+
+  .hero-content > p {
+    font-size: 0.9125rem;
+    max-width: 59%;
+  }
+
+  .hero-bottom .btn {
+    padding-inline: 1.125rem;
+  }
+
+  .hero-status {
+    font-size: 0.8125rem;
+  }
+
+  .hero-stack {
+    font-size: 0.75rem;
+  }
+}
+
+/* Celulares grandes, a partir de 430px */
+@media (min-width: 430px) {
+  .hero {
+    padding-top: 4rem;
+  }
+
+  .hero-foto {
+    width: 21rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-content > p {
+    font-size: 1rem;
+  }
+
+  .hero-bottom .btn {
+    font-size: 0.875rem;
+    padding-inline: 1.25rem;
   }
 }
