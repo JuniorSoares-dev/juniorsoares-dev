@@ -243,15 +243,23 @@
     animation: none;
   }
 }
-/* Celulares a partir de 360px */
-@media (min-width: 360px) {
+
+@media (min-width: 372px) {
   .hero {
-    padding-top: 3.5rem;
+    padding-top: 4rem;
     padding-inline: 1.5rem;
   }
 
+  .hero-foto {
+    right: -10px;
+  }
+
+  .hero-label p {
+    letter-spacing: 0.2em;
+  }
+
   .hero-content h1 {
-    font-size: 2.4rem;
+    font-size: 2.5rem;
   }
 
   .hero-content > p {
@@ -263,30 +271,6 @@
     font-size: 0.875rem;
     padding-inline: 0.875rem;
   }
-}
-
-/* Celulares a partir de 390px: mantém o visual atual do iPhone 11. */
-@media (min-width: 390px) {
-  .hero {
-    padding-top: 4rem;
-  }
-  .hero-foto {
-    right: -10px;
-  }
-  .hero-label p {
-    letter-spacing: 0.2em;
-  }
-  .hero-content h1 {
-    font-size: 2.5rem;
-  }
-  .hero-content > p {
-    font-size: 0.9125rem;
-    max-width: 59%;
-  }
-
-  .hero-bottom .btn {
-    padding-inline: 1.125rem;
-  }
 
   .hero-status {
     font-size: 0.8125rem;
@@ -297,12 +281,7 @@
   }
 }
 
-/* Celulares grandes, a partir de 430px */
-@media (min-width: 430px) {
-  .hero {
-    padding-top: 4rem;
-  }
-
+@media (min-width: 425px) {
   .hero-foto {
     width: 21rem;
   }
@@ -312,7 +291,6 @@
   }
 
   .hero-bottom .btn {
-    font-size: 0.875rem;
     padding-inline: 1.25rem;
   }
 }
