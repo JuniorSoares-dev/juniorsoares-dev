@@ -10,7 +10,9 @@
   position: relative;
   /* Altura aproximada do header fixo; o respiro visual fica no .hero. */
   padding-top: 4rem;
-  background-image: url("../assets/images/fundo-hero-mobile.webp");
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url("../assets/images/fundo-hero-mobile.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
